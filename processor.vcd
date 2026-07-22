@@ -1,0 +1,363 @@
+$date
+	Wed Jul 22 18:15:17 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module processor_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " reset $end
+$scope module uut $end
+$var wire 1 ! clk $end
+$var wire 1 " reset $end
+$var wire 1 # reg_write $end
+$var wire 8 $ pc_addr [7:0] $end
+$var wire 8 % operand2 [7:0] $end
+$var wire 8 & operand1 [7:0] $end
+$var wire 1 ' mem_write $end
+$var wire 1 ( mem_read $end
+$var wire 1 ) jmp $end
+$var wire 8 * instr [7:0] $end
+$var wire 3 + alu_select [2:0] $end
+$var wire 8 , alu_result [7:0] $end
+$scope module alu_inst $end
+$var wire 8 - B [7:0] $end
+$var wire 3 . ALU_Sel [2:0] $end
+$var wire 8 / A [7:0] $end
+$var reg 8 0 Result [7:0] $end
+$upscope $end
+$scope module cntr_inst $end
+$var wire 3 1 opcode [2:0] $end
+$var reg 3 2 alu_sel [2:0] $end
+$var reg 1 ) jump $end
+$var reg 1 ( mem_read $end
+$var reg 1 ' mem_write $end
+$var reg 1 # reg_write $end
+$upscope $end
+$scope module imem_inst $end
+$var wire 8 3 instruction [7:0] $end
+$var wire 8 4 addr [7:0] $end
+$upscope $end
+$scope module pc_inst $end
+$var wire 1 ! clk $end
+$var wire 1 ) jump $end
+$var wire 8 5 jump_addr [7:0] $end
+$var wire 1 " reset $end
+$var reg 8 6 pc [7:0] $end
+$upscope $end
+$scope module reg_inst $end
+$var wire 1 ! clk $end
+$var wire 2 7 rd [1:0] $end
+$var wire 8 8 read_data1 [7:0] $end
+$var wire 8 9 read_data2 [7:0] $end
+$var wire 1 # reg_write $end
+$var wire 2 : rs1 [1:0] $end
+$var wire 2 ; rs2 [1:0] $end
+$var wire 8 < write_data [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 <
+bx ;
+b0 :
+bx 9
+b100101 8
+bx 7
+bx 6
+b0 5
+bx 4
+bx 3
+bx 2
+bx 1
+b0 0
+b100101 /
+bx .
+bx -
+b0 ,
+bx +
+bx *
+x)
+x(
+x'
+b100101 &
+bx %
+bx $
+x#
+1"
+0!
+$end
+#5
+b10110111 ,
+b10110111 0
+b10110111 <
+0)
+0'
+0(
+1#
+b0 +
+b0 .
+b0 2
+b0 7
+b10010010 %
+b10010010 -
+b10010010 9
+b1 ;
+b0 1
+b10 *
+b10 3
+b0 $
+b0 4
+b0 6
+1!
+#10
+0!
+0"
+#15
+b1 +
+b1 .
+b1 2
+1#
+b1111110 ,
+b1111110 0
+b1111110 <
+b111001 %
+b111001 -
+b111001 9
+b10 ;
+b1 1
+b10110111 &
+b10110111 /
+b10110111 8
+b100100 *
+b100100 3
+b1 $
+b1 4
+b1 6
+1!
+#20
+0!
+#25
+1#
+b10 +
+b10 .
+b10 2
+b10110000 %
+b10110000 -
+b10110000 9
+b11 ;
+b10 1
+b110000 ,
+b110000 0
+b110000 <
+b1000110 *
+b1000110 3
+b10 $
+b10 4
+b10 6
+b1111110 &
+b1111110 /
+b1111110 8
+1!
+#30
+0!
+#35
+1#
+b11 +
+b11 .
+b11 2
+b10110010 ,
+b10110010 0
+b10110010 <
+b10010010 %
+b10010010 -
+b10010010 9
+b1 ;
+b11 1
+b110000 &
+b110000 /
+b110000 8
+b1100010 *
+b1100010 3
+b11 $
+b11 4
+b11 6
+1!
+#40
+0!
+#45
+b11101011 ,
+b11101011 0
+b11101011 <
+1#
+b0 +
+b0 .
+b0 2
+b111001 %
+b111001 -
+b111001 9
+b10 ;
+b0 1
+b100 *
+b100 3
+b100 $
+b100 4
+b100 6
+b10110010 &
+b10110010 /
+b10110010 8
+1!
+#50
+0!
+#55
+b1 +
+b1 .
+b1 2
+1#
+b111011 ,
+b111011 0
+b111011 <
+b10110000 %
+b10110000 -
+b10110000 9
+b11 ;
+b1 1
+b11101011 &
+b11101011 /
+b11101011 8
+b100110 *
+b100110 3
+b101 $
+b101 4
+b101 6
+1!
+#60
+0!
+#65
+1#
+b10 +
+b10 .
+b10 2
+b10010010 %
+b10010010 -
+b10010010 9
+b1 ;
+b10 1
+b10010 ,
+b10010 0
+b10010 <
+b1000010 *
+b1000010 3
+b110 $
+b110 4
+b110 6
+b111011 &
+b111011 /
+b111011 8
+1!
+#70
+0!
+#75
+1#
+b11 +
+b11 .
+b11 2
+b111011 ,
+b111011 0
+b111011 <
+b111001 %
+b111001 -
+b111001 9
+b10 ;
+b11 1
+b10010 &
+b10010 /
+b10010 8
+b1100100 *
+b1100100 3
+b111 $
+b111 4
+b111 6
+1!
+#80
+0!
+#85
+b11101011 ,
+b11101011 0
+b11101011 <
+1#
+b0 +
+b0 .
+b0 2
+b10110000 %
+b10110000 -
+b10110000 9
+b11 ;
+b0 1
+b110 *
+b110 3
+b1000 $
+b1000 4
+b1000 6
+b111011 &
+b111011 /
+b111011 8
+1!
+#90
+0!
+#95
+b1 +
+b1 .
+b1 2
+1#
+b1011001 ,
+b1011001 0
+b1011001 <
+b10010010 %
+b10010010 -
+b10010010 9
+b1 ;
+b1 1
+b11101011 &
+b11101011 /
+b11101011 8
+b100010 *
+b100010 3
+b1001 $
+b1001 4
+b1001 6
+1!
+#100
+0!
+#105
+1#
+b10 +
+b10 .
+b10 2
+b111001 %
+b111001 -
+b111001 9
+b10 ;
+b10 1
+b11001 ,
+b11001 0
+b11001 <
+b1000100 *
+b1000100 3
+b1010 $
+b1010 4
+b1010 6
+b1011001 &
+b1011001 /
+b1011001 8
+1!
+#110
+0!
